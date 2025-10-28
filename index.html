@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <title>Admin Panel — Ruxsat boshqaruvi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Ruxsatlarni boshqarish</h1>
+
+  <div class="user-select">
+    <label for="user">Foydalanuvchini tanlang:</label>
+    <select id="user">
+      <option value="Ali">Ali</option>
+      <option value="Vali">Vali</option>
+      <option value="Ezoza">Ezoza</option>
+    </select>
+  </div>
+
+  <div class="container">
+    <!-- Chap (mavjud ruxsatlar) -->
+    <div class="box">
+      <h3>🔒 Mavjud ruxsatlar</h3>
+      <ul id="available"></ul>
+    </div>
+
+    <!-- O‘ng (foydalanuvchiga berilgan ruxsatlar) -->
+    <div class="box">
+      <h3>✅ Berilgan ruxsatlar</h3>
+      <ul id="assigned"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
