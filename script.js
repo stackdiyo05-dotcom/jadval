@@ -18,8 +18,9 @@ renderPermissions();
 
 // Foydalanuvchini o‘zgartirganda qayta chizish
 userSelect.addEventListener("change", renderPermissions);
-// git 
+// git main 
 function renderPermissions() {
+  // skdfjgsrljflklkjdgr
   const user = userSelect.value;
   const assigned = userPermissions[user];
   const available = allPermissions.filter(p => !assigned.includes(p));
